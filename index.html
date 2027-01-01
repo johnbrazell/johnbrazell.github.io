@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>John Brazell — Technical Lead and Gameplay Systems Designer</title>
-  <meta name="description" content="John Brazell’s gameplay development portfolio: procedural generation, adaptive pacing, multiplayer interactions, developer tools, and rapid prototypes.">
+  <meta name="description" content="John Brazell’s gameplay development portfolio: Pull It Together, procedural generation, adaptive pacing, multiplayer physics, and game AI.">
   <link rel="canonical" href="https://johnbrazell.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="John Brazell — Technical Lead and Gameplay Systems Designer">
-  <meta property="og:description" content="Game systems, development tools, and pacing research from Pull It Together, alongside Unreal, Unity, and Godot prototypes.">
+  <meta property="og:description" content="From a graduate capstone to Steam. Explore Pull It Together, game AI experiments, and an interactive gradient descent lesson.">
   <meta property="og:url" content="https://johnbrazell.github.io/">
   <meta property="og:image" content="https://johnbrazell.github.io/assets/media/pull-it-together-social.jpg">
   <meta property="og:image:width" content="1232">
@@ -18,23 +18,23 @@
   <meta name="twitter:image" content="https://johnbrazell.github.io/assets/media/pull-it-together-social.jpg">
   <meta name="twitter:image:alt" content="Pull It Together final key art: a crew hauls a wagon ahead of a storm">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="stylesheet" href="assets/css/custom.css?v=20260915-2">
-  <script src="assets/js/portfolio.js?v=20261119-1" defer></script>
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261231-2">
+  <script src="assets/js/portfolio.js?v=20261231" defer></script>
 </head>
 <body>
   <!-- Portfolio originally based on Forty by HTML5 UP, CC BY 3.0. Attribution retained. -->
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header shell">
     <a class="wordmark" href="#hero">John Brazell</a>
-    <nav aria-label="Main navigation"><a href="#work">Overview</a><a href="#systems">Systems</a><a href="#tools">Tools</a><a href="#research">Research</a><a href="#prototypes">Prototypes</a><a href="#about">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Overview</a><a href="#systems">Systems</a><a href="#tools">Tools</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#prototypes">Prototypes</a><a href="#about">About</a></nav>
   </header>
   <main id="main" tabindex="-1">
     <section class="hero shell" id="hero" aria-labelledby="hero-title">
       <div>
         <h1 id="hero-title">John Brazell</h1>
         <p class="role">Technical Lead and<br>Gameplay Systems Designer</p>
-        <p class="intro">I design and implement gameplay systems in Godot, with a focus on procedural generation, adaptive pacing, and multiplayer interactions.</p>
-        <div class="inline-links hero-links"><a class="button" href="#systems">View systems</a><a href="mailto:johnmbrazell@gmail.com">Contact</a></div>
+        <p class="intro">I&rsquo;m the technical lead on Pull It Together. We started it as our grad capstone at RIT and ended up releasing it on Steam. I do most of my work in Godot and C#, and lately I&rsquo;ve been spending a lot of time training game AI.</p>
+        <div class="inline-links hero-links"><a class="button" href="#systems">View systems</a><a href="#agent-training">Game AI</a><a href="mailto:johnmbrazell@gmail.com">Contact</a></div>
       </div>
       <figure>
         <div class="trailer-shell" data-trailer="tTmVbIdu48Q"><a class="trailer-launch" href="https://www.youtube.com/watch?v=tTmVbIdu48Q" aria-label="Play the Pull It Together reveal trailer"><img src="assets/media/pull-it-together-trailer.webp" alt="Pull It Together final key art: a crew hauls a wagon ahead of a storm" width="1280" height="720" fetchpriority="high"><span class="trailer-play"><span aria-hidden="true">▶</span> Play trailer</span></a></div>
@@ -46,47 +46,61 @@
       <div class="shell project-overview" id="overview">
         <figure class="promo-art"><img src="assets/media/pull-it-together-key-art.webp" alt="Pull It Together final key art: a crew pulls and repairs a wagon as a storm approaches" width="748" height="896" loading="lazy" decoding="async"><figcaption>Final key art from the Pull It Together press kit.</figcaption></figure>
         <div>
-          <p class="section-label">Current project</p><h2 id="work-title">Pull It Together</h2>
-          <p>A cooperative survival game for one to four players. Teams haul a wagon through a generated wilderness, gather supplies, repair damage, and handle encounters while an approaching storm limits their time.</p>
-          <p>I lead the technical design and implementation of world generation, the pacing director, multiplayer interactions, animation synchronization, and development tools.</p>
+          <p class="section-label">Released on Steam</p><h2 id="work-title">Pull It Together</h2>
+          <p>You and up to three friends are pulling a wagon across a procedurally generated trail with a storm chasing you. Do you stop for supplies or see how much further you can get with a broken wheel?</p>
+          <p>When we started prototyping, none of us had done online multiplayer or procedural generation before. We decided to do both. I led the technical work on those systems, the pacing director, animation syncing and our development tools.</p>
           <dl class="project-facts">
             <div><dt>Role</dt><dd>Technical Lead and<br>Gameplay Systems Designer</dd></div>
             <div><dt>Development</dt><dd>August 2025–Present<br>Godot, C#, GDScript, shaders</dd></div>
-            <div><dt>Team False Lead</dt><dd>Three core developers and eight artists</dd></div>
+            <div><dt>Team False Lead</dt><dd>Three core developers with art, audio, and design contributors</dd></div>
             <div><dt>Publisher</dt><dd>Bad Ideas Productions</dd></div>
-            <div><dt>Planned Steam release</dt><dd><time datetime="2026-12-16">December 16, 2026</time></dd></div>
+            <div><dt>Steam release</dt><dd><time datetime="2026-12-16">December 16, 2026</time></dd></div>
             <div><dt>RPI GameFest 2026</dt><dd>Finalist: Game Design and Impact</dd></div>
           </dl>
-          <p class="small team-credit"><img src="assets/media/team-false-lead.webp" alt="Team False Lead logo" width="256" height="256" loading="lazy" decoding="async"><span>Core team: John Brazell, Leo Schindler-Gerendasi, and Jack Keegan.</span></p>
+          <p class="small team-credit"><img src="assets/media/team-false-lead.webp" alt="Team False Lead logo" width="256" height="256" loading="lazy" decoding="async"><span>Core team: John Brazell, Leo Schindler-Gerendasi, and Jack Ryan Keegan.</span></p>
           <p class="small">Team and award credits: <a href="https://gamehub.rpi.edu/gamefest-2026">RPI GameFest</a> · <a href="https://www.rit.edu/news/rit-game-design-students-shine-rpi-gamefest-2026">RIT coverage</a>.</p>
-          <div class="inline-links"><a href="https://store.steampowered.com/app/4458000/Pull_It_Together/">View on Steam</a><a href="#procgen">Generation &amp; pacing</a><a href="#replication">Multiplayer</a></div>
+          <div class="inline-links"><a href="https://store.steampowered.com/app/4458000/Pull_It_Together/">View on Steam</a><a href="#procgen">Generation &amp; pacing</a><a href="#replication">Multiplayer</a><a href="https://doi.org/10.1109/COG67430.2026.11778894">IEEE CoG paper</a></div>
         </div>
       </div>
     </section>
 
     <section class="shell section" id="systems" aria-labelledby="systems-title">
-      <header class="section-heading"><h2 id="systems-title">Gameplay systems</h2><nav class="section-nav" aria-label="Gameplay systems"><a href="#procgen">Generation &amp; pacing</a><a href="#performance">Generation timings</a><a href="#replication">Multiplayer &amp; interactions</a></nav></header>
+      <header class="section-heading"><h2 id="systems-title">Gameplay systems</h2><nav class="section-nav" aria-label="Gameplay systems"><a href="#wagon">Wagon physics</a><a href="#procgen">Generation &amp; pacing</a><a href="#erosion">Terrain erosion</a><a href="#performance">Generation timings</a><a href="#replication">Multiplayer &amp; interactions</a></nav></header>
+      <article id="wagon" class="system-article split">
+        <div>
+          <h3>Getting the wagon up a hill</h3>
+          <p>You can have two people pulling as hard as they can and still end up in a tree. A lot of it comes down to where you&rsquo;re standing relative to the wagon and which rope you grabbed.</p>
+          <p>The host applies force where your rope attaches to the wagon. If the rope is slack, you&rsquo;re doing absolutely nothing for your team. Once it&rsquo;s taut, the force increases as the rope stretches, up to a limit. Timing a heave with a friend can give you that extra little bit you need to get up a hill.</p>
+          <p>I didn&rsquo;t want to have to go looking for the right hill every time I tested this. I made a map with ten slopes, a flat stretch and a river so I could try the same hill with different numbers of people and broken wheels.</p>
+        </div>
+        <figure>
+          <video controls autoplay muted loop playsinline preload="metadata" poster="assets/media/cooperation.webp" width="1280" height="720" aria-label="Players hauling the wagon ahead of the storm">
+            <source src="assets/media/cooperation.webm" type="video/webm"><source src="assets/media/cooperation.mp4" type="video/mp4"><a href="assets/media/cooperation.mp4">Watch cooperative gameplay</a>
+          </video>
+          <figcaption>Rope pulling and storm pressure in an earlier build. <a href="assets/media/cooperation.mp4">Open clip</a></figcaption>
+        </figure>
+      </article>
       <article id="procgen" class="system-article">
         <h3>Procedural generation &amp; adaptive pacing</h3>
         <div class="split generation-columns">
           <div id="stress-director">
-            <p>A generated route needs variation in traversal difficulty, while the events during a run need to respond to what players are doing. I developed both systems around a designer-authored pacing curve.</p>
-            <p>In our CoG demonstration, the curve sets trail difficulty before play and provides the runtime target for event selection and storm pressure. Progress along the trail gives each system a common reference.</p>
-            <h4>Trail difficulty and local overrides</h4>
-            <p>Curve samples select difficulty profiles that control slope, elevation, and curvature. Connected trail segments then constrain the surrounding terrain. A river crossing can replace a difficult slope with flatter terrain: the water already adds a coordination challenge.</p>
+            <p>I wanted some control over pacing without taking away the choice to stop and gather supplies. Ten minutes in, one group could be halfway up a mountain and another could still be at the bottom.</p>
+            <p>I ended up basing the pacing curve on how far you&rsquo;ve made it down the trail. I use it to generate the level and then again as you play to help decide what events to throw at you and how fast the storm should move.</p>
+            <h4>Making a trail you can actually pull a wagon through</h4>
+            <p>The curve helps me pick how steep the trail gets, how much it winds around and how much the elevation changes. I blend noise profiles to vary the terrain around it while keeping the difficulty fairly consistent for that section. If you already have to get the wagon across a river, I can flatten that stretch out a bit.</p>
             <figure class="trail-profiles">
               <div class="profile-images"><img src="assets/media/trail-profiles-top.webp" alt="Four generated trails seen from above, with colored sections showing difficulty profiles" width="318" height="259" loading="lazy" decoding="async"><img src="assets/media/trail-profiles-side.webp" alt="Side view of generated trails showing slope and elevation across colored difficulty profiles" width="542" height="258" loading="lazy" decoding="async"></div>
               <figcaption>Difficulty profiles shape trail curvature and slope.</figcaption>
             </figure>
             <figure class="light-figure generation-graph">
               <a href="assets/media/pacing-generation.png" aria-label="Open the pacing and trail difficulty figure at full size"><img src="assets/media/pacing-generation.png" alt="Black target pacing curve above green trail difficulty values, with low-difficulty overrides at selected locations" width="2048" height="840" loading="lazy" decoding="async"></a>
-              <figcaption>Target curve and trail difficulty profiles, including local overrides. Figure from the CoG presentation; <a href="assets/media/pacing-generation.png">view full size</a>.</figcaption>
+              <figcaption>How the pacing curve translates to sections of the trail. From the CoG presentation. <a href="assets/media/pacing-generation.png">View full size</a>.</figcaption>
             </figure>
             <section class="engineering-note" aria-labelledby="generation-clients">
-              <h4 id="generation-clients">Generating a shared level across different hardware</h4>
-              <p>Hardware-dependent generation originally led me to distribute terrain from the host. I quantized height values, compressed the image, and split the transfer into chunks for clients to reassemble.</p>
-              <p>The pipeline now combines CPU base noise with GPU terrain shaping and a canonical 16-bit height representation. Peers normally generate locally from the same resolved inputs. The height-image transfer remains available as a fallback; clients still build their local terrain and environment from that data.</p>
-              <p>Cross-hardware checks have produced closely matching playable terrain. Gameplay objects use host-authoritative placement, while locally generated environmental details can vary.</p>
+              <h4 id="generation-clients">Getting the same terrain on different machines</h4>
+              <p>Early on, the same seed didn&rsquo;t always give us the same terrain on different machines. My first fix was to have the host generate the heightmap, quantize the heights, compress the image and send it out in chunks.</p>
+              <p>Now the host sends the seed and the settings it ended up using. Each client checks those and generates the terrain locally. I do the base noise on the CPU, shape the terrain on the GPU and store the heights at 16-bit precision.</p>
+              <p>The playable terrain has matched up pretty closely across the hardware we&rsquo;ve tested. The host still decides where gameplay objects go. Some of the scenery can be a little different on each machine.</p>
             </section>
           </div>
           <div class="runtime-column">
@@ -94,98 +108,226 @@
             <video controls autoplay muted loop playsinline preload="metadata" poster="assets/media/world-preview.webp" width="1000" height="750" aria-label="Trail and terrain generation progression">
               <source src="assets/media/world-preview.webm" type="video/webm"><source src="assets/media/world-preview.mp4" type="video/mp4"><a href="assets/media/world-preview.mp4">Watch the generation progression</a>
             </video>
-            <figcaption>Trail and terrain generation progression from the CoG presentation. <a href="assets/media/world-preview.mp4">Open clip</a></figcaption>
+            <figcaption>A level coming together in the CoG demo. <a href="assets/media/world-preview.mp4">Open clip</a></figcaption>
           </figure>
           <section class="runtime-correction" aria-label="Runtime correction">
-            <h4>Runtime correction</h4>
-            <p>The director combines four normalized game-state inputs into an observed <em>stress proxy</em>.</p>
+            <h4>Deciding when to give you a break</h4>
+            <p>I needed some way to tell how things were going for the team. I use four things I can track in game to come up with what we call a <em>stress proxy</em>.</p>
             <div class="stress-model">
               <p class="stress-flow">Game state <span aria-hidden="true">→</span> Observed stress proxy</p>
               <dl class="stress-weights"><div><dt>P · Player state</dt><dd>× 0.35</dd></div><div><dt>W · Wagon condition</dt><dd>× 0.25</dd></div><div><dt>T · Storm proximity</dt><dd>× 0.30</dd></div><div><dt>E · Environment</dt><dd>× 0.10</dd></div></dl>
-              <p class="small">Team progress selects the point on the target curve used for comparison; it is not another weighted input.</p>
+              <p class="small">Your progress tells me where to look on the curve. It doesn&rsquo;t add to the score.</p>
             </div>
-            <p>Event selection filters eligible events by cooldown and estimated effect. Storm speed provides a continuous adjustment between events.</p>
-            <dl class="control-rules"><div><dt>Below target</dt><dd>Add pressure through a suitable encounter or a faster storm.</dd></div><div><dt>Above target</dt><dd>Prefer a relief event or slow the storm to give players recovery time.</dd></div></dl>
+            <p>The director checks what can actually happen in your biome, what time it is and which events are still on cooldown. Then it uses the difference between the score and the target to help pick an event. I can also adjust the speed of the storm in between events.</p>
+            <dl class="control-rules"><div><dt>Below target</dt><dd>Pick an event that adds some pressure or speed up the storm.</dd></div><div><dt>Above target</dt><dd>Give the team a helpful event or slow the storm down.</dd></div></dl>
             <div class="director-icons" aria-label="Examples of game events">
-              <div><p class="small">Event examples</p><ul class="icon-list"><li><img src="assets/media/icon-tornado.webp" alt="Tornado" width="192" height="192" loading="lazy"><span>Tornado</span></li><li><img src="assets/media/icon-beaver.webp" alt="Beaver" width="192" height="192" loading="lazy"><span>Beaver</span></li><li><img src="assets/media/icon-shooting-star.webp" alt="Shooting star" width="192" height="192" loading="lazy"><span>Shooting star</span></li><li><img src="assets/media/icon-balloon.webp" alt="Balloon" width="192" height="192" loading="lazy"><span>Balloon</span></li><li><img src="assets/media/icon-treasure-map.webp" alt="Treasure map" width="192" height="192" loading="lazy"><span>Treasure map</span></li></ul></div>
+              <div><p class="small">Event examples</p><ul class="icon-list"><li><img src="assets/media/icon-tornado.webp" alt="Tornado" width="192" height="192" loading="lazy"><span>Tornado</span></li><li><img src="assets/media/icon-beaver.webp" alt="Beaver" width="192" height="192" loading="lazy"><span>Beaver</span></li><li><img src="assets/media/icon-shooting-star.webp" alt="Shooting star" width="192" height="192" loading="lazy"><span>Shooting star</span></li><li><img src="assets/media/icon-balloon.webp" alt="Balloon" width="192" height="192" loading="lazy"><span>Balloon</span></li></ul></div>
             </div>
-            <p class="small">The proxy measures game state. Its relationship to player-reported tension remains a research question. <a href="#evaluation">See the preliminary evaluation</a>.</p>
+            <p class="small">I can tell you how beat up the wagon is. Whether you&rsquo;re actually stressed about it is a separate question. <a href="#evaluation">See what we measured</a>.</p>
           </section>
           </div>
         </div>
         <section class="performance" id="performance" aria-labelledby="performance-title">
-          <h4 id="performance-title">Generation timings</h4>
+          <h4 id="performance-title">Why the trail starts inside a barn</h4>
+          <p>To get out of the barn you each have to grab a rope and heave at the same time. By the time you get to the wagon you&rsquo;ve already had to figure out how to pull something together.</p>
+          <p>I use that first rope grab to start rendering the view outside a little at a time. I run terrain mesh and scenery calculations on worker threads and give setup jobs on the main thread a shared 8 ms per frame. To cut down on hitches, I moved collision and navigation setup ahead of solo and host control. Once you hit <em>Enter Barn</em>, you can move around while the last checks finish.</p>
+          <p class="section-label">Warm same-seed restarts &middot; Single-player development build</p>
           <div class="benchmark-grid">
-            <div><p class="timing">4.5 <span>seconds</span></p><h5>Isolated heightmap</h5><p>4097 × 4097 samples<br>16.8 million height samples</p><p class="small">Trail inputs, CPU noise, GPU shaping and readback, and decoding to a CPU-readable heightmap.</p></div>
-            <div><p class="timing">15.9 <span>seconds</span></p><h5>Large playable world</h5><p>256 trail segments · ~8.2 km of trail<br>2061 × 4096 height samples</p><p class="small">Trail length estimated from ~32 m per segment. Terrain extends another 256 m before and after the trail.</p><p class="small">Terrain, materials, collision, environment, scatter, and navigation, measured through level readiness.</p></div>
+            <div>
+              <h5>80 segments &middot; 4.56 km</h5>
+              <p>925 &times; 4,096 height samples</p>
+              <p class="timing">20.4 <span>seconds to generate the world</span></p>
+              <p>Heightmap stage &middot; 5.7 s<br>Trail including heightmap &middot; 7.8 s</p>
+            </div>
+            <div>
+              <h5>160 segments &middot; 9.14 km</h5>
+              <p>1,121 &times; 4,096 height samples</p>
+              <p class="timing">41.0 <span>seconds to generate the world</span></p>
+              <p>Heightmap stage &middot; 12.5 s<br>Trail including heightmap &middot; 15.8 s</p>
+            </div>
           </div>
-          <p class="small benchmark-context">September 2, 2026 · Godot 4.6.3 editor · Ryzen 7 4800H · GTX 1660 Ti · 16 GB DDR4 · Windows 11. Representative recorded runs from repeated development checks, rounded from 4.511 s and 15.910 s. The isolated test omits gameplay modifiers and playable-world construction. The full-level test caps the long heightmap axis at 4096 samples.</p>
-          <p>Profiling separated generation from the work needed to make the world playable. CPU noise accounted for about 75% of the isolated run; mesh, material, and collider construction accounted for about 54% of the full-level run.</p>
+          <p>I tried turning the frame budget off to see how fast I could generate the same trail. The 9.14 km trail finished 13.2 seconds sooner. The catch was how long the game went between updates during loading. Turning the budget back on brought the longest gap down from 5.13 seconds to 0.44 seconds.</p>
+          <details class="benchmark-notes">
+            <summary>Compare generation timings</summary>
+            <table>
+              <thead><tr><th scope="col">Stage</th><th scope="col">8 ms budget</th><th scope="col">Budget off</th></tr></thead>
+              <tbody>
+                <tr><th colspan="3" scope="rowgroup">80 segments &middot; 4.56 km</th></tr>
+                <tr><th scope="row">Heightmap</th><td>5.7 s</td><td>3.8 s</td></tr>
+                <tr><th scope="row">Trail including heightmap</th><td>7.8 s</td><td>5.5 s</td></tr>
+                <tr><th scope="row">Barn lobby available</th><td>18.9 s</td><td>13.6 s</td></tr>
+                <tr><th scope="row">World ready</th><td>20.4 s</td><td>15.0 s</td></tr>
+                <tr><th scope="row">Restart to world ready</th><td>22.3 s</td><td>17.0 s</td></tr>
+                <tr><th scope="row">Longest update gap</th><td>0.30 s</td><td>2.22 s</td></tr>
+              </tbody>
+              <tbody>
+                <tr><th colspan="3" scope="rowgroup">160 segments &middot; 9.14 km</th></tr>
+                <tr><th scope="row">Heightmap</th><td>12.5 s</td><td>8.0 s</td></tr>
+                <tr><th scope="row">Trail including heightmap</th><td>15.8 s</td><td>10.5 s</td></tr>
+                <tr><th scope="row">Barn lobby available</th><td>39.4 s</td><td>25.8 s</td></tr>
+                <tr><th scope="row">World ready</th><td>41.0 s</td><td>27.8 s</td></tr>
+                <tr><th scope="row">Restart to world ready</th><td>43.2 s</td><td>30.4 s</td></tr>
+                <tr><th scope="row">Longest update gap</th><td>0.44 s</td><td>5.13 s</td></tr>
+              </tbody>
+            </table>
+            <p class="small">I let the first level load, then restarted three times with the same seed. Each restart built a new level with the shared resources already loaded. These are the medians.</p>
+            <p class="small">Trail time includes the route, CPU noise and heightmap. Lobby and world times start when generation starts. The lobby lets you select <em>Enter Barn</em> while the last checks finish. Restart time also includes unloading the previous level.</p>
+            <p class="small">The 8 ms budget is shared across jobs. A single step can still run over. Both versions wait for rendering, physics and resources. I measured the longest gap between engine updates during each load and took the median of the three.</p>
+            <p class="small benchmark-context">December 31, 2026 &middot; Single-player development build. Three warm restarts per size and mode. Seed 424242, Normal settings with custom trail lengths. Godot 4.6.3 .NET Debug, Vulkan Forward+, 960 &times; 540, Core i7-10700K, RTX 3070. The initial level and application startup are excluded.</p>
+          </details>
         </section>
       </article>
       <article id="replication" class="system-article">
-        <h3>Multiplayer interactions &amp; local visuals</h3>
+        <h3>Multiplayer</h3>
         <div class="split">
           <div>
-            <p>Tools and other objects move between the ground, a player’s hand, inventory, and the wagon. I built the authority and state handling for those transitions, along with the local visuals that show them.</p>
-            <h4>Held-item response</h4>
-            <p>The earlier held-item presentation lagged behind camera movement. I introduced a local visual proxy that follows the player’s view directly while the host continues to resolve shared gameplay state.</p>
-            <p>This separates the immediate visual response from the network updates used for the shared object. The comparison shows the original behavior on the left and the local proxy on the right.</p>
+            <p>Say you pick up a tool, put it in your inventory, take it back out and drop it in the wagon. Now somebody joins halfway through that. Where&rsquo;s the tool and who can use it?</p>
+            <h4>Why is my tool lagging behind my hand?</h4>
+            <p>If you turned your camera quickly, whatever you were holding would lag behind. It was especially noticeable since it was right in front of your face.</p>
+            <p>I gave the player a local copy of the model that follows their view. The host still handles what happens to the actual item.</p>
           </div>
           <figure>
             <div class="comparison-labels" aria-hidden="true"><span>Before · visible lag</span><span>After · local visual proxy</span></div>
             <video controls autoplay muted loop playsinline preload="metadata" poster="assets/media/held-items.webp" width="1280" height="720" aria-label="Held-item comparison: old lagging behavior on the left, responsive local visual proxy on the right">
               <source src="assets/media/held-items.webm" type="video/webm"><source src="assets/media/held-items.mp4" type="video/mp4"><a href="assets/media/held-items.mp4">Watch the held-item comparison</a>
             </video>
-            <figcaption>Left: the original lagging presentation. Right: the responsive local visual proxy. Development footage. <a href="assets/media/held-items.mp4">Open clip</a></figcaption>
+            <figcaption>The original version is on the left and the local model is on the right. <a href="assets/media/held-items.mp4">Open clip</a></figcaption>
           </figure>
         </div>
         <div class="text-columns">
-          <section><h4>Host authority and joining state</h4><p>The host assigns unique object IDs and handles pickup, drop, inventory, and use requests. Session-aware snapshots reconstruct the world and held-item relationships for joining players. Acknowledgments and session tokens help distinguish current state from messages from an older connection.</p></section>
-          <section id="additional"><h4>World interest and navigation</h4><p>Spatial dormancy and per-peer visibility focus synchronization on relevant objects, with interaction wakeups and cleanup behind the storm. Animal navigation uses corridor chunks around the wagon. Terrain render chunks provide another way to limit work to the area needed during play.</p></section>
+          <section><h4>Joining a game in progress</h4><p>The host gives each object an ID and handles requests to pick it up, drop it or use it. When you join, you get a snapshot that includes who&rsquo;s holding what. I use session tokens and acknowledgments to keep messages from an old connection from getting mixed in when you reconnect.</p></section>
+          <section id="additional"><h4>What actually needs to stay in sync?</h4><p>One person can be way down the trail while someone else is still gathering supplies. I track what each player needs to see and put distant objects to sleep to cut down on network traffic. Interacting with something wakes it back up. The storm cleans up what you leave behind.</p></section>
+          <section><h4>Getting a wolf across a hill</h4><p>I build the navigation in sections around the wagon so animals can get around obstacles and across bridges. That gets the wolf up the hill. Getting all four paws on the ground is a different problem. I used inverse kinematics to place each paw and tilt the body to match the slope.</p></section>
         </div>
         <section id="animation" class="animation-example">
-          <div><h4>Animation synchronization</h4><p>Movement blends, interaction selections, and action-speed parameters drive animation graphs locally on each peer. I also iterated on wagon-item clipping and added a timed escape action so a carried player can regain control.</p></div>
-          <figure><video controls autoplay muted loop playsinline preload="metadata" poster="assets/media/animation.webp" width="1600" height="452" aria-label="Side-by-side networked player animation"><source src="assets/media/animation.webm" type="video/webm"><source src="assets/media/animation.mp4" type="video/mp4"><a href="assets/media/animation.mp4">Watch networked animation</a></video><figcaption>Animation reconstructed from gameplay parameters on each peer. <a href="assets/media/animation.mp4">Open clip</a></figcaption></figure>
+          <div><h4>Syncing animations</h4><p>I sync things like how the player is moving, what they&rsquo;re interacting with and how fast they&rsquo;re doing it. Each player&rsquo;s game uses that information to run the animation locally. I also worked on items clipping through the wagon and added a timed way to break free if someone picks you up.</p></div>
+          <figure><video controls autoplay muted loop playsinline preload="metadata" poster="assets/media/animation.webp" width="1600" height="452" aria-label="Side-by-side networked player animation"><source src="assets/media/animation.webm" type="video/webm"><source src="assets/media/animation.mp4" type="video/mp4"><a href="assets/media/animation.mp4">Watch networked animation</a></video><figcaption>Each game runs the animation from the same gameplay information. <a href="assets/media/animation.mp4">Open clip</a></figcaption></figure>
         </section>
       </article>
     </section>
 
     <section class="band" id="tools" aria-labelledby="tools-title"><div class="shell section" id="tools-and-evidence">
-      <header class="section-heading"><h2 id="tools-title">Development tools &amp; telemetry</h2></header>
-      <div class="split tools-row">
-        <div><h3>Terrain preview and profiles</h3><p>I built an editor preview for inspecting trail and terrain changes before starting a full session. Environmental scatter is omitted to keep previews faster and easier to inspect.</p><p>Editable generation presets resolve into stable session inputs. Separate seed domains keep unrelated random choices from shifting when another part of generation changes.</p><p>The <a href="#procgen">generation clip and difficulty figure above</a> show how trail structure and profile choices affect the terrain.</p></div>
-        <div><h3>Run summaries and telemetry logs</h3><p>I record the target curve, computed stress proxy, events, storm adjustments, and progress during a run. Those logs support the research analysis and help trace how the director responded to game state.</p><p>The post-game summary brings the route, pacing trace, and event markers together. I can inspect where the run diverged from the target and relate it to an encounter or location along the trail.</p></div>
+      <header class="section-heading"><h2 id="tools-title">Tools I built along the way</h2></header>
+      <div class="split tools-row" id="erosion">
+        <div>
+          <h3>Adding erosion without messing up the trail</h3>
+          <p>I wanted to add hydraulic erosion to the terrain, but I&rsquo;d already spent a lot of time getting the trail to a point where you could pull a wagon through it. I kept the original heights for collision and ran the erosion on a separate heightmap for the visuals.</p>
+          <p>That still leaves you with a problem if the road you see is lower than the road you&rsquo;re driving on. I used a mask to protect the trail and gradually allow more erosion over the next 35 meters. I also made a <a href="#gradient-descent">Godot teaching lab</a> where you can follow a single droplet and compare the terrain before and after.</p>
+        </div>
+        <figure>
+          <a href="assets/media/erosion-mask.png"><img src="assets/media/erosion-mask.png" width="1001" height="510" alt="Lab view of the winding wagon route and bridge between eroded slopes" loading="lazy"></a>
+          <figcaption>Terrain constraints in the lab, using a Pull It Together level. The GPU droplet solver adapts <a href="https://github.com/SebLague/Hydraulic-Erosion">Sebastian Lague's hydraulic erosion work</a>.</figcaption>
+        </figure>
       </div>
-      <figure class="summary-figure"><img src="assets/media/post-game-summary.webp" alt="Post-game summary with a trail map above black and blue pacing traces and event icons positioned along progress to goal" width="856" height="225" loading="lazy" decoding="async"><figcaption>Post-game route, pacing trace, and event markers.</figcaption></figure>
+      <div class="split tools-row">
+        <div><h3>Editing and sharing a run</h3><p>When I&rsquo;m messing with the shape of a trail I don&rsquo;t need to wait for every tree and rock to spawn. I made an editor preview that skips that part.</p><p>I split up the random seeds as well. That way changing one part of generation doesn&rsquo;t throw off a bunch of unrelated random choices later on.</p><p>Players can edit the pacing curve and change up the events too. If you like how a run turned out, you can save the profile from the results screen and send someone a share code.</p></div>
+        <div><h3>Looking back at a run</h3><p>I log where the wagon is, the target and stress proxy, what events happened and when the storm sped up or slowed down.</p><p>I put a lot of that on the results screen too. If the blue line drops way below the target, I can see what was going on at that point in the run.</p></div>
+      </div>
+      <figure class="summary-figure">
+        <a class="run-summary" href="assets/media/run-summary.png" aria-label="Open the full run summary">
+          <img src="assets/media/run-summary.png" width="1425" height="795" loading="lazy" decoding="async" alt="Route across forest, desert and snow above the black pacing target, blue stress proxy and encounter icons">
+        </a>
+        <figcaption>The team made it 91% of the way through this 4,583-meter trail and still lost. The black line is the target and the blue line is the stress proxy. <a href="assets/media/run-summary.png">View full summary</a></figcaption>
+      </figure>
     </div></section>
 
     <section class="shell section" id="research" aria-labelledby="research-title">
       <header class="section-heading"><h2 id="research-title">Pacing research</h2><p>With Justus Robertson, Rochester Institute of Technology</p></header>
-      <p class="research-intro">This work developed from an I3D demo into an expanded CoG paper. Both describe the same approach: use one pacing target to coordinate generated terrain and runtime control. The CoG write-up details the architecture, stress model, and preliminary evaluation.</p>
+      <p class="research-intro">The pacing work I did with Justus Robertson started out as an I3D demo for Pull It Together. We expanded on it for CoG and got into how the terrain, events and storm work together and how we tested it.</p>
       <ol class="publication-history">
-        <li><p class="publication-venue">IEEE Conference on Games · 2026</p><h3>Pacing-Aware Procedural Generation and Runtime Control</h3><p>Extended paper and demo, presented September 3.</p><div class="inline-links"><a href="https://ieeexplore.ieee.org/document/11778894/">Extended paper on IEEE Xplore</a><a href="https://docs.google.com/presentation/d/1fP0E25BEL8_ynqduKgfCoFmk-GsYpv0kotvUB8F-1J0/edit?usp=sharing">CoG presentation</a></div></li>
-        <li><p class="publication-venue">ACM SIGGRAPH I3D · May 2026</p><h3>Pacing-Aware Level Generation with Dynamic Event Control</h3><p>Initial demo and companion-proceedings publication.</p><a href="https://dl.acm.org/doi/10.1145/3807895.3807929">Paper / proceedings</a></li>
+        <li><p class="publication-venue">IEEE Conference on Games · 2026</p><h3>Pacing-Aware Procedural Generation and Runtime Control</h3><p>Extended paper and demo, presented September 3.</p><div class="inline-links"><a href="https://doi.org/10.1109/COG67430.2026.11778894">Extended paper on IEEE Xplore</a><a href="https://docs.google.com/presentation/d/1fP0E25BEL8_ynqduKgfCoFmk-GsYpv0kotvUB8F-1J0/edit?usp=sharing">CoG presentation</a></div></li>
+        <li><p class="publication-venue">ACM SIGGRAPH I3D · May 2026</p><h3>Pacing-Aware Level Generation with Dynamic Event Control</h3><p>Initial demo and companion-proceedings publication.</p><a href="https://doi.org/10.1145/3807895.3807929">Paper / proceedings</a></li>
       </ol>
       <section id="evaluation" class="split evaluation">
-        <div><h3>Preliminary evaluation</h3><p>The CoG paper reports ten developer sessions with generation, events, and storm control enabled. The analysis compared the computed stress proxy with the target throughout each session.</p><dl class="evaluation-results"><div><dt>Mean absolute error</dt><dd>0.09</dd></div><div><dt>Session range</dt><dd>0.05–0.13</dd></div><div><dt>Standard deviation</dt><dd>0.03</dd></div></dl><p class="small">These results describe target tracking by the combined system. Separate component tests and player-reported tension are planned follow-up work.</p></div>
-        <figure class="light-figure"><a href="assets/media/pacing-evaluation.png" aria-label="Open the CoG pacing evaluation figure at full size"><img src="assets/media/pacing-evaluation.png" alt="CoG evaluation figure with a black target pacing curve, blue computed stress trace, and orange event markers across progress to goal" width="2048" height="1214" loading="lazy" decoding="async"></a><figcaption>CoG presentation figure: black target curve, blue stress proxy, orange events. <a href="assets/media/pacing-evaluation.png">View full size</a>.</figcaption></figure>
+        <div><h3>How close did we get?</h3><p>For the CoG paper we looked at ten runs played by the developers. We had generation, events and storm control all running together and compared the stress proxy to the target throughout each run.</p><dl class="evaluation-results"><div><dt>Mean absolute error</dt><dd>0.09</dd></div><div><dt>Session range</dt><dd>0.05–0.13</dd></div><div><dt>Standard deviation</dt><dd>0.03</dd></div></dl><p class="small">This tells us how closely the game tracked the curve. We didn&rsquo;t ask players to rate how tense they felt, and we didn&rsquo;t test each system on its own.</p></div>
+        <figure class="light-figure"><a href="assets/media/pacing-evaluation.png" aria-label="Open the CoG pacing evaluation figure at full size"><img src="assets/media/pacing-evaluation.png" alt="CoG evaluation figure with a black target pacing curve, blue computed stress trace, and orange event markers across progress to goal" width="2048" height="1214" loading="lazy" decoding="async"></a><figcaption>The black line is the target, blue is the stress proxy and orange marks the events. From our CoG presentation. <a href="assets/media/pacing-evaluation.png">View full size</a>.</figcaption></figure>
       </section>
-      <aside class="research-direction"><p class="section-label">Research direction · Early exploration</p><h3>Intent-guided playable world authoring</h3><p>I’m exploring how natural-language requests and direct controls could guide the creation of playable worlds. The question is how to keep design intent editable while preserving authored regions and gameplay constraints through regeneration.</p><p class="small">This proposed workflow builds on my existing generation and pacing systems. LLM integration and constraint-preserving editing are planned extensions.</p></aside>
+      <aside class="research-direction"><p class="section-label">Something I&rsquo;m looking into</p><h3>How much of a level can I change without having to redo the rest?</h3><p>Say I like the river crossing I just made, but I want the next mile of trail to be a little harder. I&rsquo;d like to be able to ask for that, see what settings changed and keep tweaking them myself without losing the crossing.</p><p class="small">I&rsquo;m looking at how I could use an LLM alongside the generation tools I already have. The language interface and the ability to lock parts of a level in place are still ideas I&rsquo;m exploring.</p></aside>
+    </section>
+
+    <section class="shell section" id="projects" aria-labelledby="projects-title">
+      <header class="section-heading">
+        <p class="section-label">Rochester Institute of Technology &middot; Fall 2026</p>
+        <h2 id="projects-title">Game AI &amp; applied machine learning</h2>
+        <nav class="section-nav" aria-label="Semester projects"><a href="#agent-training">Agent training</a><a href="#gradient-descent">Try gradient descent</a><a href="#classification">Classification studies</a></nav>
+      </header>
+      <article class="system-article" id="agent-training">
+        <h3>Training agents in three different games</h3>
+        <p class="research-intro">I didn&rsquo;t want to build a new training setup every time I made a game. I split the C# simulation from the Godot visuals so I can run a bunch of games from Python and Jupyter without rendering them. When an agent does something weird I can pull up the replay in Godot.</p>
+        <div class="prototype-grid">
+          <figure><a href="assets/media/race-lab.png"><img src="assets/media/race-lab.png" width="1920" height="1080" loading="lazy" alt="Chase camera behind the Race Lab car as it approaches a bend"></a><figcaption>Race Lab &middot; steering and acceleration</figcaption></figure>
+          <figure><a href="assets/media/parry-arena.png"><img src="assets/media/parry-arena.png" width="1920" height="1080" loading="lazy" alt="Two fighters facing each other across an arena with cover"></a><figcaption>Parry Arena &middot; timing and targeting</figcaption></figure>
+          <figure><a href="assets/media/scurry.png"><img src="assets/media/scurry.png" width="1920" height="1080" loading="lazy" alt="Overhead view of Scurry with paths around two clusters of obstacles"></a><figcaption>Scurry &middot; team play and replay takeover</figcaption></figure>
+        </div>
+        <div class="split">
+          <div><h4>How do you lose a fight with no enemies left?</h4>
+            <p>The last enemy was dead, but the projectile it fired was still in the air. It hit my knight 19 simulation ticks later. I changed when the knight would guard and ran the same 12 fights again. It went from winning 6 to winning 9.</p>
+            <p>I froze two versions of the fighter and tested both on the same 180 five-enemy layouts they hadn&rsquo;t seen before. Wins went from 105 to 149. What I found more interesting was that the new one won 57 fights it used to lose, but also lost 13 it used to win. I&rsquo;d changed tactics and training too, so I can&rsquo;t give the guard fix all the credit.</p>
+          </div>
+          <div><h4>How I ended up with a much slower race car</h4>
+            <p>If two drivers can both finish the oval but neither can finish the harder track, which one do you keep? I tried breaking the tie by how far they got on the harder track. The first round went pretty well. Progress went from 11.1% to 47.4% and the oval time barely changed.</p>
+            <p>By round four I was up to 48.1%. The problem was it now took 90.93 seconds to finish a lap that used to take 39.63. As far as my scoring system was concerned, that was a better driver.</p>
+          </div>
+        </div>
+      </article>
+      <article class="system-article split" id="gradient-descent">
+        <div>
+          <h3>Gradient descent with constraints</h3>
+          <p>I put together a Godot lesson on gradient descent that started with a graph and ended up using the erosion system from Pull It Together.</p>
+          <p>Try hitting <em>Step downhill</em>. The lowest point of <i>f</i>(x) = x&sup2; is at zero. With the default settings you&rsquo;d go from 3 to 0.60, but I&rsquo;ve limited x to be at least 1, so you stop there. Try another step, then turn the limit off and see what happens.</p>
+          <p>In the <a href="#erosion">erosion lab</a> I&rsquo;m limiting how much dirt a droplet can move near the trail. The droplet also has some momentum, so it won&rsquo;t always take the steepest path downhill. You can see where the two directions split in the image.</p>
+          <figure>
+            <img src="assets/media/droplet-inspector.png" width="901" height="509" alt="Godot droplet inspector comparing the local downhill direction in gold with the droplet path in cyan" loading="lazy" decoding="async">
+            <figcaption>Gold points straight downhill. Cyan shows where the droplet actually went.</figcaption>
+          </figure>
+        </div>
+        <div class="descent" hidden>
+          <svg viewBox="0 0 400 215" role="img" aria-label="Quadratic curve. A filled dot marks the accepted position and an open ring marks a rejected step.">
+            <g id="boundary"><rect x="20" width="230" height="180" fill="#ff9972" opacity=".11"/><path d="M250 0V180" stroke="#ffb895" stroke-dasharray="5 4"/><text x="239" y="25" text-anchor="end" fill="#ffc7ae">x &lt; 1</text></g>
+            <path stroke="#797f9b" d="M20 180H380 M200 0V180"/>
+            <path stroke="#c6bcff" stroke-width="3" fill="none" d="M40 16.16 Q200 343.84 360 16.16"/>
+            <g fill="currentColor" text-anchor="middle"><text x="50" y="203">-3</text><text x="200" y="203">0</text><text x="250" y="203">1</text><text x="350" y="203">3</text></g>
+            <path id="step-line" stroke="#b0eddc" stroke-width="2" stroke-dasharray="4 3"/>
+            <circle id="proposal" r="8" fill="none" stroke="#ffb895" stroke-width="2"/>
+            <circle id="accepted" r="6" fill="#b0eddc"/>
+          </svg>
+          <label for="rate">Step size <output id="rate-value" for="rate">0.40</output></label>
+          <input id="rate" type="range" min="0.05" max="0.95" step="0.05" value="0.40">
+          <label><input id="limit" type="checkbox" checked> Require x &ge; 1</label>
+          <div class="inline-links"><button class="button" id="step">Step downhill</button><button id="restart">Reset</button></div>
+          <output id="position" aria-live="polite"></output>
+        </div>
+        <noscript><img src="assets/media/gradient.png" width="1254" height="529" alt="The first descent step crosses the allowed boundary and projects back to x equals one."></noscript>
+      </article>
+      <article class="system-article" id="classification">
+        <h3>Classification studies</h3>
+        <div class="split">
+          <div><h4>Testing our models</h4><p>For our IDAI 610 team competition I worked on the evaluation notebook and getting our saved models running for testing. We froze both models first. Out of 175,202 synthetic transactions our fraud detector caught 807 of the 943 fraudulent ones and flagged four legitimate ones. For activity recognition we got a macro F1 of 0.737 across 11 activities using 432 sensor readings.</p></div>
+          <div><h4>Other class projects</h4><p>I also used Naive Bayes to classify text and worked with a team on the Titanic passenger dataset.</p></div>
+        </div>
+      </article>
     </section>
 
     <section class="band" id="prototypes" aria-labelledby="prototypes-title"><div class="shell section">
       <header class="section-heading"><h2 id="prototypes-title">Rapid prototypes</h2></header>
-      <p class="prototype-intro">Short projects across engines, using informal in-person playtesting, observation, and follow-up questions to guide iteration.</p>
+      <p class="prototype-intro">A few smaller projects I made while learning Godot, Unreal and Unity.</p>
       <div class="prototype-grid">
-        <article><a class="prototype-image" href="https://johnbrazell.itch.io/ai-demo"><img src="assets/media/prototype-unreal.png" alt="Unreal AI Demo project artwork" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Unreal · Solo · One week</p><h3>AI Demo</h3><p>I explored behavior trees, environment queries, perception, and navigation while prototyping AI behaviors in Unreal.</p><a href="https://johnbrazell.itch.io/ai-demo">View Windows prototype</a></div></article>
-        <article><a class="prototype-image" href="https://johnbrazell.itch.io/minotower-defense"><img src="assets/media/prototype-minotower.png" alt="MinoTower Defense project artwork" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Unity · Solo · Three weeks</p><h3>MinoTower Defense</h3><p>My first solo game combined enemy navigation, behavior trees for minions, and a state machine for the minotaur.</p><a href="https://johnbrazell.itch.io/minotower-defense">Play in browser</a></div></article>
-        <article><a class="prototype-image" href="https://johnbrazell.itch.io/ai-demo-godot"><img src="assets/media/prototype-godot.png" alt="Godot AI Demo cover: blue and red characters in a skirmish arena" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Godot · One week</p><h3>Godot AI Demo</h3><p>I adapted Unreal-style AI perception while learning Godot, with Codex-assisted bug-fix cleanup.</p><a href="https://johnbrazell.itch.io/ai-demo-godot">View Windows prototype</a></div></article>
+        <article id="weight-shift">
+          <a class="prototype-image" href="https://johnbrazell.itch.io/weight-shift"><img src="assets/media/weight-shift.png" alt="Weight Shift network controls beside a cannon shot and three targets" width="1152" height="648" loading="lazy" decoding="async"></a>
+          <div><p class="section-label">Godot &middot; AI-assisted prototype</p><h3>Weight Shift</h3>
+            <p>I thought adjusting the weights in a neural network might make for an interesting daily puzzle, so I vibe-coded a prototype in Godot. You get to change one weight per round and it affects all your shots. You might finally hit the closest target and send the next shot way past it.</p>
+            <p>I made ten puzzles to try the idea out, including banking a golf shot and getting the lighting right in two rooms.</p>
+            <a href="https://johnbrazell.itch.io/weight-shift">Play Weight Shift on itch.io</a>
+          </div>
+        </article>
+        <article><a class="prototype-image" href="https://johnbrazell.itch.io/ai-demo"><img src="assets/media/prototype-unreal.png" alt="Unreal AI Demo project artwork" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Unreal · Solo · One week</p><h3>AI Demo</h3><p>I gave myself a week to mess around with behavior trees, environment queries, AI perception and navigation in Unreal.</p><a href="https://johnbrazell.itch.io/ai-demo">View Windows prototype</a></div></article>
+        <article><a class="prototype-image" href="https://johnbrazell.itch.io/minotower-defense"><img src="assets/media/prototype-minotower.png" alt="MinoTower Defense project artwork" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Unity · Solo · Three weeks</p><h3>MinoTower Defense</h3><p>This was my first solo game. I used behavior trees for the minions and a state machine for the minotaur, and worked out how to get the enemies around the map.</p><a href="https://johnbrazell.itch.io/minotower-defense">Play in browser</a></div></article>
+        <article><a class="prototype-image" href="https://johnbrazell.itch.io/ai-demo-godot"><img src="assets/media/prototype-godot.png" alt="Godot AI Demo cover: blue and red characters in a skirmish arena" width="315" height="250" loading="lazy" decoding="async"></a><div><p class="section-label">Godot · One week</p><h3>Godot AI Demo</h3><p>When I was learning Godot I wanted to see if I could make something similar to Unreal&rsquo;s AI perception system. I used Codex to help clean up some bugs.</p><a href="https://johnbrazell.itch.io/ai-demo-godot">View Windows prototype</a></div></article>
       </div>
       <p class="archive-link"><a href="https://johnbrazell.itch.io/">More prototypes on itch.io</a></p>
     </div></section>
 
-    <section class="shell section about" id="about" aria-labelledby="about-title"><h2 id="about-title">About &amp; contact</h2><div><p>I hold an M.S. in Game Design and Development from Rochester Institute of Technology and am pursuing an M.S. in Artificial Intelligence. My work combines technical implementation, game design, and research prototyping.</p><p>Before game development, I served in the U.S. Air Force as an instructor, evaluator, analyst, and program manager. That experience shapes how I explain complex systems, coordinate work, and support a team.</p><p>On Pull It Together, I work with our core developers and external artists and composers, alongside responsibilities in our studio’s business operations.</p><div class="inline-links contact-links"><a href="mailto:johnmbrazell@gmail.com">johnmbrazell@gmail.com</a><a href="https://www.linkedin.com/in/john-brazell/">LinkedIn</a><a href="https://github.com/johnbrazell">GitHub</a></div></div></section>
+    <section class="shell section about" id="about" aria-labelledby="about-title"><h2 id="about-title">About &amp; contact</h2><div><p>I finished my master&rsquo;s in Game Design and Development at RIT and decided to stick around for another one in Artificial Intelligence.</p><p>Before I got into game development I was in the Air Force. I worked as an instructor, evaluator, analyst and program manager. A lot of what I did as an instructor still comes up when I&rsquo;m trying to explain how something works to the rest of the team.</p><p>There are three of us on the core team for Pull It Together. I also work with our artists and composers and help out with the business side of the studio.</p><div class="inline-links contact-links"><a href="mailto:johnmbrazell@gmail.com">johnmbrazell@gmail.com</a><a href="https://www.linkedin.com/in/john-brazell/">LinkedIn</a><a href="https://github.com/johnbrazell">GitHub</a></div></div></section>
   </main>
   <footer class="site-footer shell"><p>© 2026 John Brazell · Original design foundation: <a href="https://html5up.net">HTML5 UP</a> · Updated with help from Codex.</p><a href="#hero">Back to top</a></footer>
 </body>

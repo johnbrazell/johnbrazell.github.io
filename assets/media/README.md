@@ -4,7 +4,7 @@ These files are presentation copies of existing project footage, project-page ar
 
 ## Pull It Together
 
-Game by Team False Lead: three core developers (John Brazell, Leo Schindler-Gerendasi, and Jack Keegan) and eight artists, with music collaborators. Published by Bad Ideas Productions. John’s systems contributions are described on the portfolio pages; the gameplay visuals include collaborative game art.
+Game by Team False Lead: three core developers (John Brazell, Leo Schindler-Gerendasi, and Jack Ryan Keegan), with art, audio, and design contributors. Published by Bad Ideas Productions. John’s systems contributions are described on the portfolio pages; the gameplay visuals include collaborative game art.
 
 - `cooperation.mp4` / `.webp`: derived from the portfolio’s `RopeTetherStormCoop11.5sec.gif`.
 - `generation.mp4` / `.webp`: derived from `LevelGenStepsProgress.gif`.
@@ -15,7 +15,8 @@ Game by Team False Lead: three core developers (John Brazell, Leo Schindler-Gere
 - `pull-it-together-key-art.webp`: final press-kit `Key Art/Vertical_Cap.png`, converted to WebP with the composition unchanged.
 - `pull-it-together-trailer.webp`: final press-kit `Key Art/Increased Saturation/Screen_Size_Saturated_Logo.png`, resized to 1280 × 720 for the trailer fallback.
 - `pull-it-together-social.jpg`: final press-kit `Key Art/Main_Cap.png`, converted to JPEG at 1232 × 706 without cropping for Open Graph and Twitter previews. The three final-art files use the owner-supplied press kit received November 19, 2026.
-- `post-game-summary.webp`: exact crop of the owner-supplied post-game screenshot, retaining the route map and pacing plot. The upper navigation/header and lower Events/player/metadata panels are excluded. No generated imagery or replaced UI text.
+- `run-summary.png` is the original 80-segment run screenshot. The page crops it to the route and pacing plot in CSS and links the full summary.
+- `post-game-summary.webp`: archived crop of the owner-supplied post-game screenshot, retaining the route map and pacing plot. The upper navigation/header and lower Events/player/metadata panels are excluded. No generated imagery or replaced UI text.
 - `trail-profiles-top.webp` and `trail-profiles-side.webp`: owner-supplied difficulty-profile screenshots, lossless WebP copies at their original dimensions.
 - `icon-treasure-map.webp`: owner-supplied treasure-map event icon, resized for web use with transparency preserved.
 - `icon-storm.webp`, `icon-tornado.webp`, `icon-wagon.webp`, `icon-beaver.webp`, `icon-balloon.webp`, `icon-shooting-star.webp`, and `team-false-lead.webp`: owner-supplied game icons and team logo, resized for web use with transparency preserved.
@@ -36,3 +37,9 @@ Thumbnails come from the corresponding public project pages:
 - `prototype-spider.png`: [Spider Platformer](https://johnbrazell.itch.io/spider-platformer), with Billy Guzik; John developed the core swinging mechanics.
 
 Project and collaborator artwork is credited to its respective creators. The website template’s license does not grant a separate license to game assets or research figures.
+
+## Fall 2026 projects
+
+- `race-lab.png`, `parry-arena.png`, and `scurry.png` are original Godot view captures from John Brazell's framework (Race multi-turn chase, Parry dash chase, Scurry oval tilted). The optional 3D views include Kenney assets. These images illustrate the interfaces, not individual evaluation trials.
+- `gradient.png`, `droplet-inspector.png`, and `erosion-mask.png` are unchanged figures from slides 4-6 of John Brazell's Gradient Descent and Hydraulic Erosion live demo. The lab uses Team False Lead terrain and a droplet simulation adapted from [Sebastian Lague](https://github.com/SebLague/Hydraulic-Erosion) under MIT.
+- `weight-shift.png` is the original Classic Range desktop capture from the Weight Shift Godot prototype, with Kenney Sci-Fi UI assets (CC0).

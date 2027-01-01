@@ -22,3 +22,43 @@ document.querySelectorAll('video[autoplay]').forEach((video) => {
   // Browser preferences may block autoplay; manual controls remain available.
   video.play().catch(() => {});
 });
+
+// Browser adaptation of the lab's one-dimensional projected descent example.
+const lesson = document.querySelector('.descent');
+if (lesson) {
+  const get = id => lesson.querySelector('#' + id);
+  const rate = get('rate');
+  const limit = get('limit');
+  let x = 3;
+  const point = value => [200 + 50 * value, 180 - 16 * value * value];
+
+  function update(step) {
+    const previous = x;
+    const proposed = step ? x - Number(rate.value) * 2 * x : x;
+    x = limit.checked ? Math.max(1, proposed) : proposed;
+    const projected = proposed !== x;
+    get('boundary').style.display = limit.checked ? '' : 'none';
+    get('proposal').style.display = projected ? '' : 'none';
+    for (const [id, value] of [['accepted', x], ['proposal', proposed]]) {
+      const [cx, cy] = point(value);
+      get(id).setAttribute('cx', cx);
+      get(id).setAttribute('cy', cy);
+    }
+    get('step-line').setAttribute('d', 'M' + point(previous) + ' L' + point(proposed) + ' L' + point(x));
+    get('position').value = (projected ? 'Proposed ' + proposed.toFixed(2) + ' | ' : '') +
+      'x = ' + x.toFixed(2) + ' | Loss = ' + (x * x).toFixed(2);
+    get('rate-value').value = Number(rate.value).toFixed(2);
+  }
+
+  get('step').addEventListener('click', () => update(true));
+  get('restart').addEventListener('click', () => {
+    x = 3;
+    rate.value = '0.40';
+    limit.checked = true;
+    update(false);
+  });
+  limit.addEventListener('change', () => update(false));
+  rate.addEventListener('input', () => update(false));
+  update(false);
+  lesson.hidden = false;
+}
